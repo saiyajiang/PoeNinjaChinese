@@ -143,6 +143,42 @@ check('纯英文不受影响', T('Twisters fired at the same time can merge'),
   'Twisters fired at the same time can merge');
 check('繁中专用名不被通用层误伤', T('煉獄戰吼'), '炽焰战吼');
 
+// ── 1.0 正式版上线（2026-12-11 国际服 / 12-12 国服）后的新译名 ──
+// poe.ninja /zh-tw/ 的「各聯盟熱門職業」改用 GGG 官网繁中译名，
+// 与编年史繁中、腾讯国服简中都不是同一套；字形层只会给出「万兵之主」这类繁中腔。
+console.log('\n── 1.0 新升华：poe.ninja 官方繁中 → 腾讯国服简中 ──');
+for (const [src, exp] of [
+  ['萬兵之主', '武器大师'],       // Master at Arms
+  ['斷罪驍騎', '骑士'],           // Knight
+  ['潛伏者', '潜行者'],           // Infiltrator（编年史繁中作「潛行者」）
+  ['獄火師', '驱炎使'],           // Infernalist（覆盖编年史层旧译「驱炎师」）
+  ['夏烏拉侍僧', '夏乌拉追随者'], // Acolyte of Chayula
+  ['血法師', '命源法师'],
+  ['智勇軍師', '战术家'],
+  ['古靈軍團', '古灵使徒斗士'],
+  ['銳眼', '锐眼'],
+  ['巫妖', '巫妖']
+]) check(src, T(src), exp);
+
+console.log('\n── 1.0 页面新 UI 用词 ──');
+for (const [src, exp] of [
+  ['實況主', '主播'],
+  ['不限期聯盟', '永久联盟'],
+  ['統計資料', '统计数据'],
+  ['資料匯出', '数据导出'],
+  ['說明文件與常見問題', '文档与常见问题'],
+  ['新增私人聯盟', '新增私享服'],
+  ['Conquerors of Wraeclast', '瓦尔克拉斯征服者'],
+  ['HC Conquerors of Wraeclast', '专家·瓦尔克拉斯征服者'],
+  ['Early Access', '抢先体验'],
+  ['Master at Arms', '武器大师']
+]) check(src, T(src), exp);
+
+console.log('\n── 1.0 译名口径断言 ──');
+check('不再出现繁中腔「万兵之主」', T('萬兵之主').includes('万兵'), false);
+check('不再出现编年史旧译「驱炎师」', T('獄火師').includes('驱炎师'), false);
+check('不再出现「潜伏者」', T('潛伏者').includes('潜伏者'), false);
+
 const pass = results.filter(Boolean).length;
 console.log(`\n${pass}/${results.length} 通过`);
 
@@ -156,7 +192,12 @@ const SAMPLE = [
   '物理視為', '抗性', '有效生命池', '最大承受擊中', '恢復', '生命回復', '魔力回復',
   '生命偷取', '能量護盾充能', '主要技能', '持續時間', '範圍半徑', '每秒 次數',
   '資訊', '設定', '進階選項', '重新整理', '載入中', '登入', '伺服器', '資料庫',
-  '鋼鐵守護', '碎骨', '風魔舞者', '拾荒者護板', '灰燼之捷', '堅韌之吼'
+  '鋼鐵守護', '碎骨', '風魔舞者', '拾荒者護板', '灰燼之捷', '堅韌之吼',
+  // 1.0 正式版上线后 poe.ninja /zh-tw/ 新出现的词
+  '萬兵之主', '潛伏者', '斷罪驍騎', '獄火師', '夏烏拉侍僧', '智勇軍師',
+  '古靈軍團', '銳眼', '巫妖', '刺客', '實況主', '不限期聯盟',
+  '統計資料', '資料匯出', '說明文件與常見問題', '新增私人聯盟',
+  '已結束', '已停止更新', '查看所有流派', '可用聯盟'
 ];
 const h2s = JSON.parse(readFileSync(join(ROOT, 'data/h2s_packed.json'), 'utf8'));
 const H = {}; for (let i = 0; i < h2s.length; i += 2) H[h2s[i]] = h2s[i + 1];
