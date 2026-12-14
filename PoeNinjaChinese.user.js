@@ -3,7 +3,7 @@
 // @name:zh-CN   poe.ninja 中文化
 // @name:zh-TW   poe.ninja 中文化
 // @namespace    https://github.com/saiyajiang/PoeNinjaChinese
-// @version      2.5.0
+// @version      2.6.0
 // @description  把 poe.ninja 官方繁體中文版整页转成简体中文（腾讯国服译名优先、找不到再用编年史）；补翻官方未本地化的联盟名；切到 English 自动停手；只有「替换 / 不替换」一个开关
 // @description:zh-CN  把 poe.ninja 官方繁体中文版整页转成简体中文（腾讯国服译名优先、找不到再用编年史）；补翻官方未本地化的联盟名；切到 English 自动停手；只有「替换 / 不替换」一个开关
 // @description:zh-TW  把 poe.ninja 官方繁體中文版整頁轉成簡體中文（騰訊國服譯名優先、找不到再用編年史）；補翻官方未本地化的聯盟名；切到 English 自動停手；只有「替換 / 不替換」一個開關
@@ -62,7 +62,7 @@
   const OWNER = 'saiyajiang';        // GitHub 用户名，决定 @namespace / CDN / 更新地址
   const REPO = 'PoeNinjaChinese';
   const BRANCH = 'main';
-  const SCRIPT_VERSION = '2.5.0';
+  const SCRIPT_VERSION = '2.6.0';
 
   const CDN_BASE = `https://cdn.jsdelivr.net/gh/${OWNER}/${REPO}@${BRANCH}/data/`;
   const RAW_BASE = `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/data/`;
@@ -123,7 +123,7 @@ const INLINE_UI = [
     ["7 days", "7 天", "7 天"],
     ["Abandoned Prison", "废弃监牢", "廢棄監牢"],
     ["Account", "账号", "帳號"],
-    ["Acolyte of Chayula", "夏乌拉侍僧", "夏烏拉侍僧"],
+    ["Acolyte of Chayula", "夏乌拉追随者", "夏烏拉侍僧"],
     ["Act 1", "第一章", "第一章"],
     ["Act 2", "第二章", "第二章"],
     ["Act 3", "第三章", "第三章"],
@@ -282,6 +282,7 @@ const INLINE_UI = [
     ["Doedre's Undoing", "德瑞的毁灭", "德瑞的毀滅"],
     ["Druid", "德鲁伊", "德魯伊"],
     ["Duelist", "决斗者", "決鬥者"],
+    ["Early Access", "抢先体验", "抢先体验"],
     ["Economy", "经济", "經濟"],
     ["Economy - Path of Exile 1", "经济 — 流放之路 1", "經濟 — 流放之路 1"],
     ["Economy - Path of Exile 2", "经济 — 流放之路 2", "經濟 — 流放之路 2"],
@@ -378,7 +379,7 @@ const INLINE_UI = [
     ["Increased", "提高", "提高"],
     ["Incubator", "孵化器", "孵化器"],
     ["Incubators", "孵化器", "孵化器"],
-    ["Infernalist", "驱炎师", "獄火師"],
+    ["Infernalist", "驱炎使", "獄火師"],
     ["Infiltrator", "潜行者", "潛行者"],
     ["Influenced", "已受尊师影响", "已受尊師影響"],
     ["Inquisitor", "判官", "判官"],
@@ -445,6 +446,7 @@ const INLINE_UI = [
     ["Maps", "地图", "地圖"],
     ["Marauder", "野蛮人", "野蠻人"],
     ["Martial Weapon", "军械武器", "軍械武器"],
+    ["Master at Arms", "武器大师", "武器大师"],
     ["Master-at-Arms", "武器大师", "武器大師"],
     ["Mastery", "精通", "精通"],
     ["Max Hit", "最大承受击中", "最大承受擊中"],
@@ -2388,12 +2390,17 @@ const INLINE_LEAGUES = [
   /* INLINE_TENCENT:BEGIN */
 const INLINE_TENCENT = [
     ["卡蘭德的魔鏡", "卡兰德的魔镜"],
+    ["夏烏拉侍僧", "夏乌拉追随者"],
     ["輿圖天賦樹", "异界天赋树"],
     ["寶石稜鏡", "宝石棱镜"],
+    ["斷罪驍騎", "骑士"],
     ["法師之血", "法师之血"],
     ["瓦爾寶珠", "瓦尔宝珠"],
+    ["萬兵之主", "武器大师"],
     ["私人聯盟", "私享服"],
     ["鏡之殿堂", "镜之殿堂"],
+    ["潛伏者", "潜行者"],
+    ["獄火師", "驱炎使"],
     ["神聖石", "神圣石"],
     ["能力值", "属性值"],
     ["能量球", "充能球"],
@@ -2407,13 +2414,17 @@ const INLINE_TENCENT = [
 
   /* INLINE_WORDING:BEGIN */
 const INLINE_WORDING = [
+    ["說明文件與常見問題", "文档与常见问题"],
+    ["不限期聯盟", "永久联盟"],
     ["匯入代碼", "导入代码"],
     ["搜尋結果", "搜索结果"],
     ["檔案名稱", "文件名"],
     ["登入帳號", "登录账号"],
     ["目前價格", "当前价格"],
     ["稍後再試", "稍后重试"],
+    ["統計資料", "统计数据"],
     ["網路連線", "网络连接"],
+    ["資料匯出", "数据导出"],
     ["載入更多", "加载更多"],
     ["進階搜尋", "高级搜索"],
     ["進階選項", "高级选项"],
@@ -2423,6 +2434,7 @@ const INLINE_WORDING = [
     ["伺服器", "服务器"],
     ["優先權", "优先级"],
     ["儲存格", "单元格"],
+    ["實況主", "主播"],
     ["工具列", "工具栏"],
     ["狀態列", "状态栏"],
     ["相容性", "兼容性"],
