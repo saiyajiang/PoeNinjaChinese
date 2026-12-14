@@ -574,10 +574,10 @@
   "Chronomancer": "塑时术师",
   "Disciple of Varashta": "瓦拉煞的门徒",
   "Invoker": "祈求者",
-  "Acolyte of Chayula": "夏乌拉侍僧",
+  "Acolyte of Chayula": "夏乌拉追随者",
   "Witchhunter": "猎巫人",
   "Tactician": "战术家",
-  "Infernalist": "驱炎师",
+  "Infernalist": "驱炎使",
   "Bloodmage": "命源法师",
   "Blood Mage": "命源法师",
   "Lich": "巫妖",
@@ -607,7 +607,9 @@
   "Master-at-Arms": "武器大师",
   "Varek": "瓦雷克",
   "Blood Lord": "血之领主",
-  "Ruthless": "无情"
+  "Ruthless": "无情",
+  "Master at Arms": "武器大师",
+  "Early Access": "抢先体验"
  },
  "tw": {
   "Economy - Path of Exile 1": "經濟 — 流放之路 1",
@@ -1216,6 +1218,8 @@
   "Master-at-Arms": "武器大師",
   "Varek": "瓦雷克",
   "Blood Lord": "血之領主",
-  "Ruthless": "無情"
+  "Ruthless": "無情",
+  "Master at Arms": "武器大师",
+  "Early Access": "抢先体验"
  }
 }
